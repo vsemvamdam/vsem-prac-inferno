@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "pro_inferno_85",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 1",
+  "nameEn": "Mid · CT spawn 1",
+  "pos": {
+   "x": 2292.060059,
+   "y": 2027.689941,
+   "z": 135.956955
+  },
+  "ang": {
+   "pitch": -27.336044,
+   "yaw": -138.387222
+  },
+  "dest": {
+   "x": 400.46356201171875,
+   "y": 610.4998779296875,
+   "z": 83.4892807006836
+  },
+  "releasePoint": {
+   "x": 2292.06005859375,
+   "y": 2027.68994140625,
+   "z": 175.46875
+  },
+  "destination": "Mid",
+  "sourcePad": "ct1",
+  "source": {
+   "player": "oontoma",
+   "round": 19,
+   "event": "Urban Riga Open Season 7",
+   "url": "https://setpos.gg/inferno/mid/ct1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 68
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 68
+  },
+  "recipeHash": "27168b88a44b60cb28818f4218e20af2a96d51fbc7687101a2e6832c2dd03c69",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_82",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 2",
+  "nameEn": "Mid · CT spawn 2",
+  "pos": {
+   "x": 2353.0,
+   "y": 1977.0,
+   "z": 135.518875
+  },
+  "ang": {
+   "pitch": -25.772888,
+   "yaw": -140.30159
+  },
+  "dest": {
+   "x": 415.1765441894531,
+   "y": 582.5587158203125,
+   "z": 85.39097595214844
+  },
+  "releasePoint": {
+   "x": 2353.0,
+   "y": 1977.0,
+   "z": 171.328125
+  },
+  "destination": "Mid",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "hoolig4n",
+   "round": 18,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/inferno/mid/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 47
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 68
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 47
+  },
+  "recipeHash": "b6847746927fc47243c88561dc7d1f7c333fdede4784011afcf52afbd81dc35e",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_86",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Banana · CT spawn 2",
+  "nameEn": "Banana · CT spawn 2",
+  "pos": {
+   "x": 2353.0,
+   "y": 1977.0,
+   "z": 135.518875
+  },
+  "ang": {
+   "pitch": -34.777557,
+   "yaw": -167.614288
+  },
+  "dest": {
+   "x": 161.55426025390625,
+   "y": 1524.650390625,
+   "z": 106.02626037597656
+  },
+  "releasePoint": {
+   "x": 2348.405029296875,
+   "y": 1975.992919921875,
+   "z": 171.125
+  },
+  "destination": "Banana",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "HUASOPEEK",
+   "round": 8,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/inferno/banana/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 39
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 77
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 141
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 149
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 182
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 38
+  },
+  "recipeHash": "665d76b551a232577c3f25d596e2e4a43e90c551d63293085e4dfa138b53ceb1",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_84",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 3",
+  "nameEn": "Mid · CT spawn 3",
+  "pos": {
+   "x": 2397.0,
+   "y": 2079.0,
+   "z": 132.767548
+  },
+  "ang": {
+   "pitch": -27.125931,
+   "yaw": -140.354797
+  },
+  "dest": {
+   "x": 328.53216552734375,
+   "y": 589.7359619140625,
+   "z": 84.625732421875
+  },
+  "releasePoint": {
+   "x": 2394.031005859375,
+   "y": 2076.53759765625,
+   "z": 164.84375
+  },
+  "destination": "Mid",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "hoolig4n",
+   "round": 21,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/inferno/mid/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 33
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 81
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 33
+  },
+  "recipeHash": "0775bfa1f4f162ac1b1e92fc52ce81507b3500c8850d80ea2557d92828edc005",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_170",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Half Wall · CT spawn 3",
+  "nameEn": "Half Wall · CT spawn 3",
+  "pos": {
+   "x": 2397.0,
+   "y": 2079.0,
+   "z": 132.767548
+  },
+  "ang": {
+   "pitch": -42.411346,
+   "yaw": -178.198929
+  },
+  "dest": {
+   "x": 348.68914794921875,
+   "y": 1781.5855712890625,
+   "z": 127.75049591064453
+  },
+  "releasePoint": {
+   "x": 2397.0,
+   "y": 2079.0,
+   "z": 170.5
+  },
+  "destination": "Half Wall",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "nut nut",
+   "round": 7,
+   "event": "Roman Imperium Cup IX",
+   "url": "https://setpos.gg/inferno/half-wall/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 52
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 94
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 52
+  },
+  "recipeHash": "5f39ad07b0b9c95e0ff288d2a097d5078fafe75779f425f9cd21fff6c828caff",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_11",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 4",
+  "nameEn": "Mid · CT spawn 4",
+  "pos": {
+   "x": 2472.349854,
+   "y": 2005.969971,
+   "z": 134.505051
+  },
+  "ang": {
+   "pitch": -23.298218,
+   "yaw": -141.820801
+  },
+  "dest": {
+   "x": 386.45867919921875,
+   "y": 584.6398315429688,
+   "z": 84.8222427368164
+  },
+  "releasePoint": {
+   "x": 2469.748291015625,
+   "y": 2003.929443359375,
+   "z": 163.125
+  },
+  "destination": "Mid",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "hoolig4n",
+   "round": 16,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/inferno/mid/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 26
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 50
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 79
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 26
+  },
+  "recipeHash": "6ce16afe02db68d85adfefcc13e3a54006c7401753acca43c027544e56ab9114",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_21",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Banana · CT spawn 4",
+  "nameEn": "Banana · CT spawn 4",
+  "pos": {
+   "x": 2472.349854,
+   "y": 2005.969971,
+   "z": 134.505051
+  },
+  "ang": {
+   "pitch": -35.329285,
+   "yaw": -169.452789
+  },
+  "dest": {
+   "x": 119.03942108154297,
+   "y": 1514.4571533203125,
+   "z": 106.03128814697266
+  },
+  "releasePoint": {
+   "x": 2468.490966796875,
+   "y": 2005.252197265625,
+   "z": 166.4375
+  },
+  "destination": "Banana",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "HUASOPEEK",
+   "round": 9,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/inferno/banana/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 27
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 67
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift",
+     "jump"
+    ],
+    "ms": 139
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 40
+  },
+  "recipeHash": "3460309b9ff95be57485271024c9686f4e5a6c284be14de90b842369bc26fe8f",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_81",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Bottom Banana · CT spawn 4",
+  "nameEn": "Bottom Banana · CT spawn 4",
+  "pos": {
+   "x": 2472.349854,
+   "y": 2005.969971,
+   "z": 134.505051
+  },
+  "ang": {
+   "pitch": -59.884071,
+   "yaw": -160.444672
+  },
+  "dest": {
+   "x": 139.76795959472656,
+   "y": 1062.8389892578125,
+   "z": 87.70941162109375
+  },
+  "releasePoint": {
+   "x": 2324.560546875,
+   "y": 1953.4576416015625,
+   "z": 180.9375
+  },
+  "destination": "Bottom Banana",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "MartinezSa",
+   "round": 15,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/inferno/bottom-banana/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 10
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 78
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 175
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "79a73175f53ed1f39739946a1930a4119eceac3c5fedafe258bb75816f9c97ea",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 2467.18,
+    "y": 2004.14
+   },
+   {
+    "x": 2452.26,
+    "y": 1998.84
+   },
+   {
+    "x": 2431.41,
+    "y": 1991.44
+   },
+   {
+    "x": 2408.91,
+    "y": 1983.44
+   },
+   {
+    "x": 2386.41,
+    "y": 1975.44
+   },
+   {
+    "x": 2363.9,
+    "y": 1967.44
+   },
+   {
+    "x": 2341.41,
+    "y": 1959.45
+   }
+  ]
+ },
+ {
+  "id": "pro_inferno_147",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Ramp · CT spawn 4",
+  "nameEn": "Ramp · CT spawn 4",
+  "pos": {
+   "x": 2472.349854,
+   "y": 2005.969971,
+   "z": 134.505051
+  },
+  "ang": {
+   "pitch": -21.586426,
+   "yaw": -143.806915
+  },
+  "dest": {
+   "x": 31.707178115844727,
+   "y": 719.9309692382812,
+   "z": 78.03125
+  },
+  "releasePoint": {
+   "x": 2447.621337890625,
+   "y": 1987.91064453125,
+   "z": 174.828125
+  },
+  "destination": "Ramp",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "gxx",
+   "round": 17,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/inferno/ramp/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 46
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 74
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 74
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 46
+  },
+  "recipeHash": "9a6074f5a266f380e55eb8e8cd50ffc5b1e9053e5d604ca1e1e6faa58b34790e",
+  "sourceDifficulty": "moderate"
+ },
+ {
+  "id": "pro_inferno_10",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 5",
+  "nameEn": "Mid · CT spawn 5",
+  "pos": {
+   "x": 2493.0,
+   "y": 2090.0,
+   "z": 132.551376
+  },
+  "ang": {
+   "pitch": -29.205093,
+   "yaw": -140.195847
+  },
+  "dest": {
+   "x": 418.4907531738281,
+   "y": 592.8070678710938,
+   "z": 85.4498062133789
+  },
+  "releasePoint": {
+   "x": 2488.122802734375,
+   "y": 2085.93603515625,
+   "z": 177.890625
+  },
+  "destination": "Mid",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "Jimpphat",
+   "round": 4,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/inferno/mid/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 9
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 82
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 143
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "0298a26b31119578cc9ca56581a4554d1bc7d319d8bdbe1ca138a9cfed9dbcc6",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_108",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Banana · CT spawn 5",
+  "nameEn": "Banana · CT spawn 5",
+  "pos": {
+   "x": 2493.0,
+   "y": 2090.0,
+   "z": 132.551376
+  },
+  "ang": {
+   "pitch": -35.141479,
+   "yaw": -167.517471
+  },
+  "dest": {
+   "x": 119.30486297607422,
+   "y": 1648.6707763671875,
+   "z": 121.20004272460938
+  },
+  "releasePoint": {
+   "x": 2490.7705078125,
+   "y": 2089.506591796875,
+   "z": 164.0625
+  },
+  "destination": "Banana",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "nopzy",
+   "round": 4,
+   "event": "HyperX Retake Season 12",
+   "url": "https://setpos.gg/inferno/banana/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "ctrl",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 18
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "ctrl",
+     "jump"
+    ],
+    "ms": 34
+   }
+  ],
+  "technique": "Crouched w-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": true,
+   "jumpLeadMs": 18
+  },
+  "recipeHash": "8e690a763280998f37ac2146cc736a3484a14cf2a9f03c53207bca90ab220413",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_148",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Ramp · CT spawn 5",
+  "nameEn": "Ramp · CT spawn 5",
+  "pos": {
+   "x": 2493.0,
+   "y": 2090.0,
+   "z": 132.551376
+  },
+  "ang": {
+   "pitch": -22.494843,
+   "yaw": -142.385559
+  },
+  "dest": {
+   "x": 31.886260986328125,
+   "y": 702.6476440429688,
+   "z": 78.03125
+  },
+  "releasePoint": {
+   "x": 2467.664306640625,
+   "y": 2070.464111328125,
+   "z": 167.734375
+  },
+  "destination": "Ramp",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "meowpop",
+   "round": 19,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/inferno/ramp/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift",
+     "jump"
+    ],
+    "ms": 30
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 37
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 115
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 124
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 37
+  },
+  "recipeHash": "574fbf2bf2f0f3c3e4a968a162b830419dfed5e23e076b38da96de7837be683b",
+  "sourceDifficulty": "moderate"
+ },
+ {
+  "id": "pro_inferno_154",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Half Wall · CT spawn 5",
+  "nameEn": "Half Wall · CT spawn 5",
+  "pos": {
+   "x": 2493.0,
+   "y": 2090.0,
+   "z": 132.551376
+  },
+  "ang": {
+   "pitch": -31.968155,
+   "yaw": -176.744614
+  },
+  "dest": {
+   "x": 349.1163024902344,
+   "y": 1870.196044921875,
+   "z": 138.65553283691406
+  },
+  "releasePoint": {
+   "x": 2493.0,
+   "y": 2090.0,
+   "z": 175.984375
+  },
+  "destination": "Half Wall",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "p3kko",
+   "round": 2,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/inferno/half-wall/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 108
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "fc56fe367e8ee80edc33aaa979951a7fcfd46ec481c5d21b606a55fd86a84494",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_83",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Mid · CT spawn 6",
+  "nameEn": "Mid · CT spawn 6",
+  "pos": {
+   "x": 2456.830078,
+   "y": 2153.159912,
+   "z": 132.077179
+  },
+  "ang": {
+   "pitch": -26.848877,
+   "yaw": -138.25264
+  },
+  "dest": {
+   "x": 452.09619140625,
+   "y": 582.3667602539062,
+   "z": 85.72877502441406
+  },
+  "releasePoint": {
+   "x": 2453.91015625,
+   "y": 2150.5537109375,
+   "z": 164.34375
+  },
+  "destination": "Mid",
+  "sourcePad": "ct6",
+  "source": {
+   "player": "mag1k3Y",
+   "round": 15,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/inferno/mid/ct6"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 24
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 24
+  },
+  "recipeHash": "bb2e6b5fb72b643d5dcaa6c4340de1bb05e6c717d40f2c1cdd9cf4a02d277e16",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_164",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Second Mid · CT spawn 6",
+  "nameEn": "Second Mid · CT spawn 6",
+  "pos": {
+   "x": 2456.830078,
+   "y": 2153.159912,
+   "z": 132.077179
+  },
+  "ang": {
+   "pitch": -31.6008,
+   "yaw": -132.867279
+  },
+  "dest": {
+   "x": 814.8306274414062,
+   "y": 152.71282958984375,
+   "z": 90.70610809326172
+  },
+  "releasePoint": {
+   "x": 2453.916015625,
+   "y": 2150.0224609375,
+   "z": 166.015625
+  },
+  "destination": "Second Mid",
+  "sourcePad": "ct6",
+  "source": {
+   "player": "fr3nd",
+   "round": 26,
+   "event": "FOX Legacy Season 1",
+   "url": "https://setpos.gg/inferno/second-mid/ct6"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 33
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 33
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 71
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 79
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 79
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 106
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 38
+  },
+  "recipeHash": "dbf0bc34a9b09399ba590c8358d5eee4586ecc1f99247d42820771017819eabc",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_inferno_173",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Banana · CT spawn 6",
+  "nameEn": "Banana · CT spawn 6",
+  "pos": {
+   "x": 2456.830078,
+   "y": 2153.159912,
+   "z": 132.077179
+  },
+  "ang": {
+   "pitch": -41.316147,
+   "yaw": -127.178078
+  },
+  "dest": {
+   "x": 239.7035369873047,
+   "y": 1335.1927490234375,
+   "z": 109.54605865478516
+  },
+  "releasePoint": {
+   "x": 2326.87353515625,
+   "y": 2251.679443359375,
+   "z": 157.453125
+  },
+  "destination": "Banana",
+  "sourcePad": "ct6",
+  "source": {
+   "player": "chelo",
+   "round": 11,
+   "event": "FRAG University 2026",
+   "url": "https://setpos.gg/inferno/ct6"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "d"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "d",
+     "jump"
+    ],
+    "ms": 543
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 549
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "d"
+    ],
+    "ms": 614
+   }
+  ],
+  "technique": "Running jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "right",
+   "moveMs": 543,
+   "jumpLeadMs": 6
+  },
+  "recipeHash": "8ddf609dc50027f1331d3d949f4267d6feb04406f8beac4162372a2413aff2cf",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 2453.12,
+    "y": 2155.97
+   },
+   {
+    "x": 2439.28,
+    "y": 2166.46
+   },
+   {
+    "x": 2429.92,
+    "y": 2173.56
+   },
+   {
+    "x": 2408.44,
+    "y": 2189.84
+   },
+   {
+    "x": 2384.83,
+    "y": 2207.74
+   },
+   {
+    "x": 2372.63,
+    "y": 2216.99
+   },
+   {
+    "x": 2348.23,
+    "y": 2235.49
+   }
+  ]
+ }
+]

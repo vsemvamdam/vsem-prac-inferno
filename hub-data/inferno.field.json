@@ -1,0 +1,531 @@
+{
+ "stations": [
+  {
+   "zone": "T-Spawn",
+   "pos": {
+    "x": -1586.52,
+    "y": 440.79,
+    "z": -46.0
+   },
+   "yaw": 90
+  },
+  {
+   "zone": "CT-Spawn",
+   "pos": {
+    "x": 2493.0,
+    "y": 2090.0,
+    "z": 132.551
+   },
+   "yaw": -90
+  },
+  {
+   "zone": "A-Site",
+   "pos": {
+    "x": 2151.853759765625,
+    "y": 293.9380798339844,
+    "z": 160.03125
+   },
+   "yaw": 86.579833984375,
+   "callout": "BombsiteA"
+  },
+  {
+   "zone": "B-Site",
+   "pos": {
+    "x": 670.9476318359375,
+    "y": 2619.54443359375,
+    "z": 144.4143829345703
+   },
+   "yaw": -86.5005111694336,
+   "callout": "BombsiteB"
+  },
+  {
+   "zone": "Mid",
+   "pos": {
+    "x": 472.2627868652344,
+    "y": 649.4730834960938,
+    "z": 95.28965759277344
+   },
+   "yaw": -15.581695556640625,
+   "callout": "Middle"
+  },
+  {
+   "zone": "Retake",
+   "pos": {
+    "x": 2529.09619140625,
+    "y": 1288.8157958984375,
+    "z": 160.03125
+   },
+   "yaw": -119.98374938964844,
+   "callout": "Library"
+  },
+  {
+   "zone": "Execute",
+   "pos": {
+    "x": 1195.841552734375,
+    "y": -275.5006103515625,
+    "z": 260.03125
+   },
+   "yaw": 82.066162109375,
+   "callout": "Apartments"
+  },
+  {
+   "zone": "Mid Control",
+   "pos": {
+    "x": 1367.97705078125,
+    "y": 678.9176635742188,
+    "z": 133.12351989746094
+   },
+   "yaw": -156.82159423828125,
+   "callout": "TopofMid"
+  },
+  {
+   "zone": "Anti-Rush",
+   "pos": {
+    "x": 457.2605895996094,
+    "y": 1833.369384765625,
+    "z": 136.03121948242188
+   },
+   "yaw": 61.63330078125,
+   "callout": "Banana"
+  }
+ ],
+ "pads": [
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 1,
+   "origin": {
+    "x": -1586.52,
+    "y": 440.79,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 1
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 2,
+   "origin": {
+    "x": -1520.06,
+    "y": 430.891,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 2
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 3,
+   "origin": {
+    "x": -1657.23,
+    "y": 419.577,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 3
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 4,
+   "origin": {
+    "x": -1675.62,
+    "y": 351.695,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 4
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 5,
+   "origin": {
+    "x": -1662.18,
+    "y": 288.762,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 6,
+   "origin": {
+    "x": -1531.0,
+    "y": 544.0,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 1
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 7,
+   "origin": {
+    "x": -1491.0,
+    "y": 490.0,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 2
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 8,
+   "origin": {
+    "x": -1596.0,
+    "y": 579.0,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 3
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 9,
+   "origin": {
+    "x": -1657.0,
+    "y": 544.0,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 4
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 10,
+   "origin": {
+    "x": -1668.0,
+    "y": 489.0,
+    "z": -46.0
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 11,
+   "origin": {
+    "x": -1533.0,
+    "y": 745.0,
+    "z": -24.0
+   },
+   "floor": null,
+   "num": 6
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 12,
+   "origin": {
+    "x": -1518.0,
+    "y": 624.0,
+    "z": -24.0
+   },
+   "floor": null,
+   "num": 7
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 13,
+   "origin": {
+    "x": -1603.0,
+    "y": 768.0,
+    "z": -24.0
+   },
+   "floor": null,
+   "num": 8
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 14,
+   "origin": {
+    "x": -1650.0,
+    "y": 718.0,
+    "z": -24.0
+   },
+   "floor": null,
+   "num": 9
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 15,
+   "origin": {
+    "x": -1649.0,
+    "y": 641.0,
+    "z": -24.0
+   },
+   "floor": null,
+   "num": 10
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 16,
+   "origin": {
+    "x": 2483.56,
+    "y": 2299.9001,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 1
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 17,
+   "origin": {
+    "x": 2436.0,
+    "y": 2355.0,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 2
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 18,
+   "origin": {
+    "x": 2479.32,
+    "y": 2213.4702,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 3
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 19,
+   "origin": {
+    "x": 2374.47,
+    "y": 2171.85,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 4
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 20,
+   "origin": {
+    "x": 2296.68,
+    "y": 2199.54,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 21,
+   "origin": {
+    "x": 2493.0,
+    "y": 2090.0,
+    "z": 140.843
+   },
+   "floor": {
+    "x": 2493.0,
+    "y": 2090.0,
+    "z": 132.551
+   },
+   "num": 2
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 22,
+   "origin": {
+    "x": 2456.83,
+    "y": 2153.16,
+    "z": 140.843
+   },
+   "floor": {
+    "x": 2456.83,
+    "y": 2153.16,
+    "z": 132.077
+   },
+   "num": 3
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 23,
+   "origin": {
+    "x": 2472.3499,
+    "y": 2005.97,
+    "z": 140.843
+   },
+   "floor": {
+    "x": 2472.0,
+    "y": 2005.0,
+    "z": 134.592
+   },
+   "num": 1
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 24,
+   "origin": {
+    "x": 2353.0,
+    "y": 1977.0,
+    "z": 140.843
+   },
+   "floor": {
+    "x": 2353.0,
+    "y": 1977.0,
+    "z": 135.519
+   },
+   "num": 4
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 25,
+   "origin": {
+    "x": 2292.06,
+    "y": 2027.69,
+    "z": 140.843
+   },
+   "floor": {
+    "x": 2292.06,
+    "y": 2027.69,
+    "z": 135.957
+   },
+   "num": 6
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 26,
+   "origin": {
+    "x": 2438.0,
+    "y": 1900.0,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 6
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 27,
+   "origin": {
+    "x": 2420.99,
+    "y": 1965.77,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 7
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 28,
+   "origin": {
+    "x": 2417.0,
+    "y": 1824.0,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 8
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 29,
+   "origin": {
+    "x": 2342.83,
+    "y": 1792.11,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 9
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 30,
+   "origin": {
+    "x": 2270.0,
+    "y": 1831.0,
+    "z": 140.843
+   },
+   "floor": null,
+   "num": 10
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 32,
+   "origin": {
+    "x": -1579.0,
+    "y": 673.0,
+    "z": -40.0
+   },
+   "floor": null,
+   "num": 11
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 33,
+   "origin": {
+    "x": 2397.0,
+    "y": 2079.0,
+    "z": 155.0
+   },
+   "floor": {
+    "x": 2397.0,
+    "y": 2079.0,
+    "z": 132.768
+   },
+   "num": 5
+  }
+ ],
+ "sequences": {
+  "A Execute": [
+   "ve75e081e",
+   "v6dd08e1b",
+   "veb4297d3"
+  ],
+  "B Execute": [
+   "v5a8bb1ba",
+   "v5fa178bc",
+   "va0f11a12"
+  ],
+  "A Retake": [
+   "vse4d55c98f",
+   "v8222046f"
+  ],
+  "B Retake": [
+   "vd17211fb",
+   "vd68295d5",
+   "vsed66035b3"
+  ]
+ },
+ "destinations": {
+  "vd85aa130": "Mid",
+  "v6f678f92": "Mid",
+  "vb19d309a": "Mid",
+  "v5a826c12": "mid",
+  "vb6656108": "Mid",
+  "v20710087": "mid"
+ }
+}

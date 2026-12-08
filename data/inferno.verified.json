@@ -1,0 +1,3428 @@
+{
+  "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+  "protocol": "upright-1",
+  "lineups": {
+    "vd17211fb": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "6b8fc705dc9285407b89220a90fae200621527a953edf649a97e2b98e570ae28",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-3",
+        "variant-client-4"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        49.707,
+        49.707
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1569.553955078125,
+          "y": 1025.2015380859375,
+          "z": 239.43115234375
+        },
+        "v": {
+          "x": -186.9770965576172,
+          "y": 257.0298767089844,
+          "z": 595.4832153320312
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 711.73,
+          "y": 2200.01,
+          "z": 138.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "veb4cfec0": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "78c1a1d0a6f70c1e47f69f93560432cf8d7341a2ac399befd126fb3f711fb038",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-3"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        2.117,
+        2.108
+      ],
+      "spread": 0.01,
+      "ref": {
+        "p": {
+          "x": 1764.45751953125,
+          "y": 1233.9000244140625,
+          "z": 267.7938232421875
+        },
+        "v": {
+          "x": -573.597900390625,
+          "y": -43.19927215576172,
+          "z": 626.7767333984375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 168.04,
+          "y": 803.54,
+          "z": 82.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "vb19d309a": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "80b70f8a29bb0812c7b6bc50f3596ce7474360c58c669bf4001d4e1384cbf3f2",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        10.535,
+        10.524
+      ],
+      "spread": 0.014,
+      "ref": {
+        "p": {
+          "x": 2462.608,
+          "y": 1996.88,
+          "z": 234.577
+        },
+        "v": {
+          "x": -396.22,
+          "y": -342.553,
+          "z": 699.364
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 541.83,
+          "y": 567.77,
+          "z": 90.4
+        },
+        "grenadeType": 5
+      }
+    },
+    "v5a826c12": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "7508d9f85c20c682135ceb210cb92842d026c3959578b26bed292734f2699643",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        43.153,
+        43.148
+      ],
+      "spread": 0.01,
+      "ref": {
+        "p": {
+          "x": 2343.627,
+          "y": 1969.232,
+          "z": 235.789
+        },
+        "v": {
+          "x": -395.431,
+          "y": -327.723,
+          "z": 711.595
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 417.1,
+          "y": 587.43,
+          "z": 85.42
+        },
+        "grenadeType": 5
+      }
+    },
+    "vb6656108": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "2048e9b962dbeb6d131c76213d6a34b9927073926fb418e4e4b74539eaca7ba1",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        78.107,
+        78.107
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 2281.888,
+          "y": 2018.321,
+          "z": 233.89
+        },
+        "v": {
+          "x": -429.129,
+          "y": -395.267,
+          "z": 613.045
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 424.4,
+          "y": 602.53,
+          "z": 85.52
+        },
+        "grenadeType": 5
+      }
+    },
+    "va7e63cdf": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "18d4b564b77b046ca6a28ab7e6284fa86f7da623ea40a121cf85a2f146a8b3d0",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        6.522,
+        6.525
+      ],
+      "spread": 0.022,
+      "ref": {
+        "p": {
+          "x": 2205.057,
+          "y": 1918.534,
+          "z": 238.183
+        },
+        "v": {
+          "x": -378.574,
+          "y": -355.816,
+          "z": 704.51
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 327.22,
+          "y": 585.41,
+          "z": 84.34
+        },
+        "grenadeType": 5
+      }
+    },
+    "v5170b9d8": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "c9db3d0242a5b73590638a291a2cde336d28861369d06f774c6b84703534c1ad",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        1.317,
+        1.317
+      ],
+      "spread": 0.014,
+      "ref": {
+        "p": {
+          "x": 2205.501,
+          "y": 1918.124,
+          "z": 238.217
+        },
+        "v": {
+          "x": -359.847,
+          "y": -373.09,
+          "z": 705.944
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 823.51,
+          "y": 46.35,
+          "z": 86.74
+        },
+        "grenadeType": 5
+      }
+    },
+    "ve3b2a788": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "51129ce81e5bdaf17934aa08938c04dbfe4e29b3403b0a35e71566478ba03241",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-3",
+        "variant-client-4"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        1.121,
+        1.121
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 437.1138916015625,
+          "y": 1787.85986328125,
+          "z": 313.67034912109375
+        },
+        "v": {
+          "x": 185.94467163085938,
+          "y": 383.8752746582031,
+          "z": 376.37548828125
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1050.94,
+          "y": 2636.92,
+          "z": 244.44
+        },
+        "grenadeType": 5
+      }
+    },
+    "ve75e081e": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "32d262c28b9dd292ac398eaf5507c0e0fdf751f8b350b2b07eff176215478efc",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-3"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        0.875,
+        0.875
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 100.14762878417969,
+          "y": -187.93594360351562,
+          "z": 152.8640899658203
+        },
+        "v": {
+          "x": 366.1294860839844,
+          "y": 307.0007019042969,
+          "z": 750.3709716796875
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1839.18,
+          "y": 1363.06,
+          "z": 162.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "v1421520d": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "4fda3cf55575a5d6a675b55fd2ba276310bc67ae5ca518142122e3a811e6ae78",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.032,
+        0.032
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 212.819,
+          "y": 439.305,
+          "z": 186.155
+        },
+        "v": {
+          "x": 289.897,
+          "y": 105.028,
+          "z": 874.046
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1871.25,
+          "y": 1346.08,
+          "z": 162.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "v85b9b3ec": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "142fa8ed69b2c37544ef0fafac9784086170f32b3417b2615f12997c73f4350f",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.029,
+        0.029
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 811.651,
+          "y": -284.113,
+          "z": 192.636
+        },
+        "v": {
+          "x": 194.449,
+          "y": 288.227,
+          "z": 852.152
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1866.37,
+          "y": 1347.8,
+          "z": 162.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "vc12ac943": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "a13681d7c6a9aab61e1fd137d3c6e033760ed6029f8e0bcc510e218bea33cbf6",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-3",
+        "variant-client-4"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        28.819,
+        28.819
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 424.593505859375,
+          "y": 1776.9534912109375,
+          "z": 229.4531707763672
+        },
+        "v": {
+          "x": 35.79703903198242,
+          "y": 632.3690185546875,
+          "z": 506.93670654296875
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 547.46,
+          "y": 3200.66,
+          "z": 174.84
+        },
+        "grenadeType": 5
+      }
+    },
+    "v5fa178bc": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "3c604920b10f495011f57e0c6b70f7c7e5dc8cfc48da2696078632cd3818b46d",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-3",
+        "variant-client-4"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        14.174,
+        14.174
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -240.68206787109375,
+          "y": 790.559814453125,
+          "z": 129.49710083007812
+        },
+        "v": {
+          "x": 255.1896209716797,
+          "y": 444.182861328125,
+          "z": 713.1358642578125
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 959.15,
+          "y": 2729.67,
+          "z": 134.51
+        },
+        "grenadeType": 5
+      }
+    },
+    "vf8e87c79": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "80db0eb73f532334ef14cc0bd34aaaf892dc20c9480cb7d62cf674ab877e1cfb",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.928,
+        0.928
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 551.872,
+          "y": 2998.58,
+          "z": 229.695
+        },
+        "v": {
+          "x": 252.333,
+          "y": -202.49,
+          "z": 296.357
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1060.35,
+          "y": 2649.94,
+          "z": 242.53
+        },
+        "grenadeType": 5
+      }
+    },
+    "v6df07a74": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "077774d53520d6d2e507f96c081fa54d6cd5a6181d7fa324297d7c56c8c5bb76",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.615,
+        0.615
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 126.914,
+          "y": 1604.509,
+          "z": 180.158
+        },
+        "v": {
+          "x": 266.812,
+          "y": 447.957,
+          "z": 428.685
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1009.67,
+          "y": 2637.85,
+          "z": 244.31
+        },
+        "grenadeType": 5
+      }
+    },
+    "v5029e41a": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "95e5e1d6f8988582e755181b8f1d3b8ede2e8c49fde5a3c83a672da6956f6445",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        3.056,
+        3.056
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1499.41,
+          "y": 913.005,
+          "z": 245.341
+        },
+        "v": {
+          "x": -571.988,
+          "y": 128.074,
+          "z": 608.328
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2033.22,
+          "y": 1104.1,
+          "z": 170.5
+        },
+        "grenadeType": 5
+      }
+    },
+    "v0acce90c": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "0e4ad07cfb3d515ad8864d3633f9f81bd2e0123ba3ecc6b0e3d9907cf883ebe3",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        37.785,
+        37.786
+      ],
+      "spread": 0.01,
+      "ref": {
+        "p": {
+          "x": 105.535,
+          "y": -193.221,
+          "z": 148.922
+        },
+        "v": {
+          "x": 593.437,
+          "y": 84.1,
+          "z": 584.045
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2308.26,
+          "y": 138.48,
+          "z": 119.64
+        },
+        "grenadeType": 5
+      }
+    },
+    "v1c4d9f29": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "acf05306adbb20e5f1724b1350d364a9304248f06cd96312bf2f96b992399ce9",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.009,
+        0.009
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 269.332,
+          "y": -130.94,
+          "z": 162.931
+        },
+        "v": {
+          "x": 594.543,
+          "y": 42.212,
+          "z": 590.387
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2196.9,
+          "y": 26.77,
+          "z": 121.83
+        },
+        "grenadeType": 5
+      }
+    },
+    "v0f841ac4": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "21fef7fe5150354b539c3ff98a08f7c6c397c1314cfdf76ecede32e460ecc644",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.039,
+        0.039
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 217.782,
+          "y": 440.568,
+          "z": 182.025
+        },
+        "v": {
+          "x": 498.402,
+          "y": 159.837,
+          "z": 699.818
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2643.2,
+          "y": 1128.23,
+          "z": 162.91
+        },
+        "grenadeType": 5
+      }
+    },
+    "vcacc0425": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "ddcd5c7c3252693c559bbebeabeb3a0aa4f9badf24deadc231a88963b5d2a6d4",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-3",
+        "variant-client-4"
+      ],
+      "passSha256": [
+        "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+        "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        0.063,
+        0.063
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1284.46533203125,
+          "y": 804.8633422851562,
+          "z": 219.6650848388672
+        },
+        "v": {
+          "x": 271.4482727050781,
+          "y": 79.91731262207031,
+          "z": 612.8246459960938
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2443.12,
+          "y": 1117.09,
+          "z": 170.44
+        },
+        "grenadeType": 5
+      }
+    },
+    "v8b634870": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "f7018614b9c23a51f5c01c51de4da303fb04efe6af8d8ad9a044575612ca69e0",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.088,
+        0.088
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 814.378,
+          "y": -284.666,
+          "z": 191.663
+        },
+        "v": {
+          "x": 309.946,
+          "y": 265.807,
+          "z": 811.086
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2526.66,
+          "y": 1170.81,
+          "z": 160.41
+        },
+        "grenadeType": 5
+      }
+    },
+    "v1caacf0e": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "2d77d24bd325a9e4ebd6a7bef9a86ce1b1aea13d2fe93a3c711a78944415329c",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        3.784,
+        3.784
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 812.092,
+          "y": -281.86,
+          "z": 185.065
+        },
+        "v": {
+          "x": 138.776,
+          "y": 249.722,
+          "z": 606.576
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1425.09,
+          "y": 671.02,
+          "z": 125.15
+        },
+        "grenadeType": 5
+      }
+    },
+    "veb0dcf7e": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "e2e997eb3e09a6a421e3305f3fef6971e29804d272af6f1ba8950c5ab5ec4eff",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.035,
+        0.035
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 738.547,
+          "y": 251.223,
+          "z": 165.655
+        },
+        "v": {
+          "x": 401.467,
+          "y": 338.081,
+          "z": 424.441
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1494.69,
+          "y": 1066.31,
+          "z": 159.71
+        },
+        "grenadeType": 5
+      }
+    },
+    "ve721222f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "a861f768a4ecaaae885b5b2c2c649d860da2b2ee3b98f0ae7498e6ff962899f2",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.01,
+        0.01
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 267.002,
+          "y": -127.106,
+          "z": 165.131
+        },
+        "v": {
+          "x": 496.249,
+          "y": 203.963,
+          "z": 683.173
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2269.38,
+          "y": 799.48,
+          "z": 153.01
+        },
+        "grenadeType": 5
+      }
+    },
+    "v12ed30aa": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "7d6069da84ba59a128bfcfb4302fea101e90e3321ce5f77eccb29bd9ccaac8af",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.031,
+        0.031
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 964.758,
+          "y": 426.482,
+          "z": 171.491
+        },
+        "v": {
+          "x": 456.529,
+          "y": 101.311,
+          "z": 486.767
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2322.91,
+          "y": 818.12,
+          "z": 154.73
+        },
+        "grenadeType": 5
+      }
+    },
+    "v9d1b9874": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "f6a0f976f70985aad0ebdad36821dd784265cd9af9dc7844bd7ba18099320156",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        1.584,
+        1.584
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1371.374,
+          "y": -90.022,
+          "z": 200.537
+        },
+        "v": {
+          "x": 647.29,
+          "y": -2.238,
+          "z": 191.403
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2291.91,
+          "y": -105.08,
+          "z": 108.44
+        },
+        "grenadeType": 5
+      }
+    },
+    "vdc25ea53": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "194caab421054030a15b68a9dc738a49896058281e8514983c042040e0eebe2f",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        39.998,
+        39.998
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -836.095,
+          "y": 785.58,
+          "z": 71.458
+        },
+        "v": {
+          "x": 625.244,
+          "y": -100.729,
+          "z": 507.145
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1375.42,
+          "y": 426.03,
+          "z": 122.78
+        },
+        "grenadeType": 5
+      }
+    },
+    "v096a9802": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "c850b56500bb0c4f97499814bbfb65f7c08ed59e3930ad85ac980b3c2a304da8",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        0.255,
+        0.255
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 739.604,
+          "y": 252.672,
+          "z": 163.147
+        },
+        "v": {
+          "x": 445.733,
+          "y": 394.31,
+          "z": 318.538
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1480.79,
+          "y": 301.57,
+          "z": 130.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "vb792d71c": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "790a7326125a56e9f4a6d4ec505732b0d057e8b1dcae38ec43b51ce33c1f60de",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        52.266,
+        43.123
+      ],
+      "spread": 9.148,
+      "ref": {
+        "p": {
+          "x": 1161.527,
+          "y": 570.998,
+          "z": 209.437
+        },
+        "v": {
+          "x": 662.664,
+          "y": -410.311,
+          "z": 471.328
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1456.44,
+          "y": 2.82,
+          "z": 264.74
+        },
+        "grenadeType": 5
+      }
+    },
+    "v04869ab8": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "30bc94a77056389b45a42611be8c6ae9cc001e8e7dbf7bd9a0fb373ea5f6dee7",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        4.524,
+        4.524
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1617.98,
+          "y": -285.657,
+          "z": 324.991
+        },
+        "v": {
+          "x": 437.014,
+          "y": -469.376,
+          "z": 210.547
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2028.75,
+          "y": -65.58,
+          "z": 220.45
+        },
+        "grenadeType": 5
+      }
+    },
+    "vd46646b5": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "c694dee5aaaf479130cdf26f6f9f1de1ae3f8edb59ae3c1acd4fdaa35e55a595",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "cs2_molotov_spawn",
+        "file": "inferno-1.log",
+        "rawLogSHA256": "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "byteSplitLine": 1535
+      },
+      "errors": [
+        3.216,
+        3.216
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1762.148438,
+          "y": -76.807098,
+          "z": 232.079788
+        },
+        "v": {
+          "x": 383.925507,
+          "y": 555.141235,
+          "z": 280.248932
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2154.17,
+          "y": -190,
+          "z": 102.74
+        },
+        "grenadeType": 2
+      }
+    },
+    "ve5f58a1d": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "93029e21290b4b23b12a3600520aff030e25199acce5892a63ca216f8562b454",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "cs2_molotov_spawn",
+        "file": "inferno-1.log",
+        "rawLogSHA256": "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "byteSplitLine": 1557
+      },
+      "errors": [
+        49.969,
+        49.969
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 470.90213,
+          "y": 2025.727051,
+          "z": 210.64296
+        },
+        "v": {
+          "x": -342.599152,
+          "y": 369.649292,
+          "z": 449.010284
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 403.4,
+          "y": 2515.83,
+          "z": 324.91
+        },
+        "grenadeType": 2
+      }
+    },
+    "v9b20b21f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "714bf6ca297c39bb1b9a8418d72f5e0ee8ab21c19b7762ae1ddcd3ff5e0d2592",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "cs2_molotov_spawn",
+        "file": "inferno-1.log",
+        "rawLogSHA256": "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "byteSplitLine": 1599
+      },
+      "errors": [
+        34.099,
+        34.099
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 472.53714,
+          "y": 2026.830078,
+          "z": 210.803421
+        },
+        "v": {
+          "x": -273.664062,
+          "y": 415.930359,
+          "z": 455.779449
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 109.38,
+          "y": 2550.74,
+          "z": 199.47
+        },
+        "grenadeType": 2
+      }
+    },
+    "va2a60487": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "eac9e3413cb91d96d2a4633e9c0ad21390e202d5e22263a6e35d56002da74d59",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        7.489,
+        7.494
+      ],
+      "spread": 0.01,
+      "ref": {
+        "p": {
+          "x": 973.696,
+          "y": 2767.772,
+          "z": 219.424
+        },
+        "v": {
+          "x": -269.128,
+          "y": -334.26,
+          "z": 364.914
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 536.37,
+          "y": 2224.62,
+          "z": 389.91
+        },
+        "grenadeType": 1
+      }
+    },
+    "vd68295d5": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "9b7a035551ed72e6a80a44db1c266a6c6e2875e3bd2a72b192dc459aeab00e56",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        10.168,
+        10.168
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 540.221,
+          "y": 3080.026,
+          "z": 283.025
+        },
+        "v": {
+          "x": 126.562,
+          "y": -590.718,
+          "z": 301.096
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 745.89,
+          "y": 2120.11,
+          "z": 349.81
+        },
+        "grenadeType": 1
+      }
+    },
+    "va0f11a12": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "397a87c116efb891fad2c6667f203d4daae7f6aafea4bb1e6d815748a6f776cb",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        7.336,
+        7.328
+      ],
+      "spread": 0.01,
+      "ref": {
+        "p": {
+          "x": 485.666,
+          "y": 2025.829,
+          "z": 211.548
+        },
+        "v": {
+          "x": 280.162,
+          "y": 373.845,
+          "z": 487.21
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 940.93,
+          "y": 2633.32,
+          "z": 580.77
+        },
+        "grenadeType": 1
+      }
+    },
+    "vb41c928c": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "1bea2a1af9518bdbfb12f5dbb3aa8ac8d69d286da4a291e9f2f92490ae072f31",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        8.668,
+        8.668
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 376.485,
+          "y": 1678.524,
+          "z": 228.139
+        },
+        "v": {
+          "x": 317.046,
+          "y": 568.729,
+          "z": 451.503
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 891.69,
+          "y": 2602.7,
+          "z": 539.33
+        },
+        "grenadeType": 1
+      }
+    },
+    "v9e8b9e5d": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "bcdcec395b845164a91647e840b187cd1c53d38f2a2b6afdcc57db621baba779",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        59.654,
+        73.095
+      ],
+      "spread": 13.583,
+      "ref": {
+        "p": {
+          "x": 140.673,
+          "y": 1616.04,
+          "z": 199.588
+        },
+        "v": {
+          "x": 528.336,
+          "y": 582.549,
+          "z": 362.341
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 823.03,
+          "y": 2445.53,
+          "z": 376.34
+        },
+        "grenadeType": 1
+      }
+    },
+    "vb70e6f65": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "8a01ef578d7f02290d7ae571cb6c283c3d13af59b1e994dec688a749b80741ce",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        7.181,
+        7.181
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 477.969,
+          "y": 2026.614,
+          "z": 211.617
+        },
+        "v": {
+          "x": -30.348,
+          "y": 463.14,
+          "z": 490.107
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 443.83,
+          "y": 2547.62,
+          "z": 242.64
+        },
+        "grenadeType": 1
+      }
+    },
+    "va7bd311f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "b042ba3d89df2bf2e0515ac3f6e3d7e20662586730066d6785c5086df18b8794",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        9.808,
+        9.808
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -656.833,
+          "y": 539.926,
+          "z": 66.575
+        },
+        "v": {
+          "x": 468.762,
+          "y": 417.374,
+          "z": 521.954
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 104.91,
+          "y": 1218.16,
+          "z": 492.25
+        },
+        "grenadeType": 1
+      }
+    },
+    "vc83e7f6e": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "335788c26b9b2cbe7f54ff2a6bbd34716c5c476fa5dcd7d7aee6247f1bf35926",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        12.019,
+        12.019
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 155.664,
+          "y": 1022.114,
+          "z": 147.782
+        },
+        "v": {
+          "x": 37,
+          "y": 567.417,
+          "z": 363.723
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 217.29,
+          "y": 1927.5,
+          "z": 327.15
+        },
+        "grenadeType": 1
+      }
+    },
+    "va3a0c7d7": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "a9d4ea98039aed401c8de386c61b0a6c829f883a812e349f4c75173f4c75a9f9",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        8.07,
+        8.07
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -246.365,
+          "y": 911.17,
+          "z": 90.89
+        },
+        "v": {
+          "x": 444.334,
+          "y": -143.079,
+          "z": 487.566
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 475.68,
+          "y": 678.67,
+          "z": 460.69
+        },
+        "grenadeType": 1
+      }
+    },
+    "v37fe790f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "3ac5ee719ef7c056983c990d2ed08380511e27c9c9037ae10a7b4f5333487755",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        25.567,
+        25.567
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 315.497,
+          "y": 462.67,
+          "z": 162.091
+        },
+        "v": {
+          "x": 617.608,
+          "y": 90.309,
+          "z": 256.962
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1306.11,
+          "y": 604.41,
+          "z": 162.47
+        },
+        "grenadeType": 1
+      }
+    },
+    "v731ef239": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "f4fb974a71de01731ef6ed3993f117dac8ad58f087ac6e0835ba5cf20989d39e",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        6.399,
+        6.399
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 858.987,
+          "y": 308.479,
+          "z": 162.899
+        },
+        "v": {
+          "x": 422.634,
+          "y": 454.886,
+          "z": 264.735
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1320.06,
+          "y": 407.19,
+          "z": 141.36
+        },
+        "grenadeType": 1
+      }
+    },
+    "vse4d55c98f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "47f43b2e976e6a53bc3a09d6db03619cd29e0458ab367dbab4a348b44b22f43a",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        13.014,
+        13.014
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 2631.411,
+          "y": -146.768,
+          "z": 225.907
+        },
+        "v": {
+          "x": -65.756,
+          "y": 29.622,
+          "z": 671.136
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2250.8,
+          "y": 24.13,
+          "z": 118.98
+        },
+        "grenadeType": 5
+      }
+    },
+    "vsed66035b3": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "614b7457a8330e3c14195a8ae59eae93f3d3dd1a0441f99986dcfc05f1b35a0e",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        13.558,
+        13.558
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 564.538,
+          "y": 2623.334,
+          "z": 240.925
+        },
+        "v": {
+          "x": -8.528,
+          "y": 124.649,
+          "z": 663.336
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 531.04,
+          "y": 3209.53,
+          "z": 165.57
+        },
+        "grenadeType": 5
+      }
+    },
+    "vscb66d24f6": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "b4a6b6963feddbe4a179000d194e19049a869fe46606ac75430a3ee144fab2dc",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        11.884,
+        11.884
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 682.882,
+          "y": 2643.138,
+          "z": 220.419
+        },
+        "v": {
+          "x": 16.55,
+          "y": -92.471,
+          "z": 668.431
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 758.85,
+          "y": 2218.59,
+          "z": 138.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "vs445582e32": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "6dd42a5de241d0e6c8afdc9420eebb83632ecf0f7baa6fb8af3360118b193342",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        25.159,
+        25.159
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 46.217,
+          "y": 439.973,
+          "z": 161.873
+        },
+        "v": {
+          "x": 20.983,
+          "y": 81.957,
+          "z": 669.677
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 164.07,
+          "y": 830.38,
+          "z": 81.14
+        },
+        "grenadeType": 5
+      }
+    },
+    "vs3e19e8502": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "8f7f37e38a09a724fe7d4e9ae3d909bb2ab6e5400edadf5da3d2e1a8924c9229",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "variant-client-1",
+        "variant-client-2"
+      ],
+      "passSha256": [
+        "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+        "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "recorded"
+      },
+      "errors": [
+        7.372,
+        7.372
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1514.85,
+          "y": 1047.637,
+          "z": 236.314
+        },
+        "v": {
+          "x": -29.946,
+          "y": -98.829,
+          "z": 667.054
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1396.27,
+          "y": 534.9,
+          "z": 120.15
+        },
+        "grenadeType": 5
+      }
+    },
+    "v76f867ea": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "5f269b546b9d82f28a795c4d852a74c4231b2806d0c0c75075f565920cbd410d",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        41.242,
+        41.242
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 956.7094116210938,
+          "y": 2661.232421875,
+          "z": 210.4484100341797
+        },
+        "v": {
+          "x": -179.70114135742188,
+          "y": 556.9305419921875,
+          "z": 336.39398193359375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 754.47,
+          "y": 2323.92,
+          "z": 138.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "vd85aa130": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "15b3e44e53970a85e267278f541f0585aa09d11e906c273b62dad3769ddc6ced",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        51.819,
+        51.819
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 2483.59423828125,
+          "y": 2081.52587890625,
+          "z": 232.2212371826172
+        },
+        "v": {
+          "x": -396.801025390625,
+          "y": -357.5057678222656,
+          "z": 686.3363037109375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 381.68,
+          "y": 528.47,
+          "z": 86.8
+        },
+        "grenadeType": 5
+      }
+    },
+    "v6f678f92": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "4c83f9d16adb871e890ac5cf3861ced4d8dcc324deb163802123f61bd844059a",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-125210-154100",
+        "inferno-20261207-130035-237000"
+      ],
+      "passSha256": [
+        "7beb214b6cb4c843e1fea8298791c5563af21b70e86cb25892ec0969730a4576",
+        "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        1.169,
+        1.169
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 2446.809814453125,
+          "y": 2144.164306640625,
+          "z": 204.65594482421875
+        },
+        "v": {
+          "x": -422.7264404296875,
+          "y": -379.50286865234375,
+          "z": 364.5612487792969
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1593.76,
+          "y": 1800.65,
+          "z": 162.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "v20710087": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "83f96aa9e045c7a312ad87742a6d3f228a9fc73b00bd44bbe58d1adcf812152a",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        28.97,
+        28.97
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 2386.63525390625,
+          "y": 2070.6103515625,
+          "z": 231.49855041503906
+        },
+        "v": {
+          "x": -437.262451171875,
+          "y": -353.9373779296875,
+          "z": 646.6197509765625
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 309.06,
+          "y": 538.15,
+          "z": 85.95
+        },
+        "grenadeType": 5
+      }
+    },
+    "v9343b1bc": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "bae16a52eb36f5cac0a3d1fbc7edbf1b64b5ad49a1859a565e16fe25c3d97d28",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        0.316,
+        0.316
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 560.6240234375,
+          "y": 701.1693725585938,
+          "z": 193.0244903564453
+        },
+        "v": {
+          "x": 609.3564453125,
+          "y": -201.21922302246094,
+          "z": 482.9187927246094
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2238.89,
+          "y": 29.8,
+          "z": 119.77
+        },
+        "grenadeType": 5
+      }
+    },
+    "v1a8b8602": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "ab18d9f1aca376c21fd6af0bce9b8ad6b65a7c8951b80f542043e2d8e796f25b",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        55.891,
+        55.891
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1324.6588134765625,
+          "y": 424.2760009765625,
+          "z": 207.62269592285156
+        },
+        "v": {
+          "x": 110.89984893798828,
+          "y": 196.84779357910156,
+          "z": 636.0638427734375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1837.05,
+          "y": 1333.74,
+          "z": 162.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "v17fe5bdd": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "8d28d887ba47208871312f31da9a8a84c97865c5b501994b4a43e1533ffd4d9d",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        63.913,
+        63.913
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 47.20136260986328,
+          "y": 452.5459899902344,
+          "z": 152.5631561279297
+        },
+        "v": {
+          "x": 62.49488830566406,
+          "y": 612.3936767578125,
+          "z": 276.9356689453125
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 229.34,
+          "y": 1784.99,
+          "z": 124.9
+        },
+        "grenadeType": 5
+      }
+    },
+    "v5a8bb1ba": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "40a307fdeb1f9f6befd0bc18487df7930bfc053baab5300af1baee72bc9ccf8f",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        6.599,
+        6.599
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 457.7471618652344,
+          "y": 1848.653564453125,
+          "z": 230.44264221191406
+        },
+        "v": {
+          "x": 20.214799880981445,
+          "y": 647.18017578125,
+          "z": 464.30517578125
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 518.8,
+          "y": 3196,
+          "z": 164.92
+        },
+        "grenadeType": 5
+      }
+    },
+    "vb00b3d66": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "f5ce637a1bad5bd5dddc29c552d7de6468e9c5805e6163d733798402fcb39ab3",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-124502-475500",
+        "inferno-20261207-125210-154100"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        38.753,
+        38.753
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 480.00982666015625,
+          "y": 2017.7252197265625,
+          "z": 215.80760192871094
+        },
+        "v": {
+          "x": 55.76527786254883,
+          "y": 88.14010620117188,
+          "z": 666.8932495117188
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 735.23,
+          "y": 2421.04,
+          "z": 138.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "ve8c25e36": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "3cdbf0e0d1817ce73c2b2be6e3e3897266e00c2a841a6d9194c794e59aa0a1e5",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        16.266,
+        16.266
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1305.9853515625,
+          "y": 1182.9317626953125,
+          "z": 254.15054321289062
+        },
+        "v": {
+          "x": 546.5548706054688,
+          "y": -88.5226821899414,
+          "z": 386.09136962890625
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2090.66,
+          "y": 1070.12,
+          "z": 170.49
+        },
+        "grenadeType": 5
+      }
+    },
+    "v1bbdbcdb": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "9f2b35b44e9a6da10e3e1a66141df6bf9b185be9cf159626f4669470a57c624d",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        15.477,
+        15.477
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1306.775634765625,
+          "y": 804.5450439453125,
+          "z": 220.1358184814453
+        },
+        "v": {
+          "x": 215.8159942626953,
+          "y": 66.86766815185547,
+          "z": 636.0638427734375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2272.06,
+          "y": 1102.54,
+          "z": 166.76
+        },
+        "grenadeType": 5
+      }
+    },
+    "vfe55c9d4": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "5cf8a39574a6eda2a16dbf7ab8b1b07c1bf6c471752bf9456ee8d4b78067b0fc",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        74.639,
+        74.639
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -877.60986328125,
+          "y": 570.7015991210938,
+          "z": 70.41075897216797
+        },
+        "v": {
+          "x": 574.5982055664062,
+          "y": 30.948530197143555,
+          "z": 626.4384155273438
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1497.82,
+          "y": 644.47,
+          "z": 121.7
+        },
+        "grenadeType": 5
+      }
+    },
+    "ve5917d5b": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "20f2847858a3e30e81a122cb6ceb8aac54876df60f26abe5ac637c2b0a3cb419",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        38.01,
+        44.754
+      ],
+      "spread": 6.796,
+      "ref": {
+        "p": {
+          "x": 297.0595397949219,
+          "y": 659.9193725585938,
+          "z": 93.1270751953125
+        },
+        "v": {
+          "x": 223.99594116210938,
+          "y": -29.557476043701172,
+          "z": 636.0638427734375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1297.02,
+          "y": 513.17,
+          "z": 122.03
+        },
+        "grenadeType": 5
+      }
+    },
+    "v6dd08e1b": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "c2cd367b4626cfe77786543fa45d792ce6d013eec13fa2ffa9939fafac180843",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        3.453,
+        3.453
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 349.0079040527344,
+          "y": 2013.4661865234375,
+          "z": 240.67977905273438
+        },
+        "v": {
+          "x": 365.9720153808594,
+          "y": -252.4387664794922,
+          "z": 781.4887084960938
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2312.14,
+          "y": 984.63,
+          "z": 158
+        },
+        "grenadeType": 5
+      }
+    },
+    "v6797b1bd": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "9a9a157dc7a95f8f874da1ff12400b8c1b675a27126fee5819b6c900e20b8339",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        26.895,
+        26.895
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 271.85186767578125,
+          "y": -289.4725036621094,
+          "z": 201.49172973632812
+        },
+        "v": {
+          "x": 372.1295471191406,
+          "y": 189.56951904296875,
+          "z": 803.87744140625
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2321.46,
+          "y": 765.28,
+          "z": 155.21
+        },
+        "grenadeType": 5
+      }
+    },
+    "v145b40b7": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "8a0f24c7b5c62fa156f24c8539826b2e300aa5e2b97cdc344e6c951ef2285773",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        2.892,
+        2.892
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -920.7055053710938,
+          "y": 584.0266723632812,
+          "z": 66.0636978149414
+        },
+        "v": {
+          "x": 627.3914794921875,
+          "y": -14.90506649017334,
+          "z": 522.1483764648438
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1401.19,
+          "y": 527.84,
+          "z": 120.34
+        },
+        "grenadeType": 5
+      }
+    },
+    "v8222046f": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "0410743f512fc6b1242f2f7554e7cb6b2976a37161c3ed369903303784735246",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        47.534,
+        47.534
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1829.836181640625,
+          "y": 598.5415649414062,
+          "z": 230.87144470214844
+        },
+        "v": {
+          "x": 455.88665771484375,
+          "y": -400.2935485839844,
+          "z": 295.90106201171875
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2605.53,
+          "y": -160.61,
+          "z": 210.8
+        },
+        "grenadeType": 3
+      }
+    },
+    "v1ef44b82": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "b8b0a1c014195eb35e6a6c6fe3fae86ec6c644bc42667f4bdfa80cc9f7c11326",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        68.352,
+        68.352
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1240.6072998046875,
+          "y": -674.8744506835938,
+          "z": 201.15054321289062
+        },
+        "v": {
+          "x": 36.58740234375,
+          "y": 552.467041015625,
+          "z": 386.09136962890625
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 1275.73,
+          "y": -283.77,
+          "z": 263.47
+        },
+        "grenadeType": 2
+      }
+    },
+    "v1b0749a6": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "20673e17a88bb34ccfd4890048a00232e61de0246c53608c585d4693a0c980c7",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        15.178,
+        15.178
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -301.072021484375,
+          "y": -88.41570281982422,
+          "z": 107.03663635253906
+        },
+        "v": {
+          "x": 641.1641845703125,
+          "y": 45.36411666870117,
+          "z": 67.49099731445312
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 198.97,
+          "y": -50.36,
+          "z": 50.89
+        },
+        "grenadeType": 2
+      }
+    },
+    "v72380cee": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "07f5fc3f1b4019b5539ca9cf6c39d56fbf793025f08271811887e7d280de10a7",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123411-356400",
+        "inferno-20261207-123809-788200"
+      ],
+      "passSha256": [
+        "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        1.049,
+        1.049
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1578.7227783203125,
+          "y": -371.7391357421875,
+          "z": 322.8314208984375
+        },
+        "v": {
+          "x": 610.1466064453125,
+          "y": 262.8219299316406,
+          "z": 119.46023559570312
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2535.56,
+          "y": -44.49,
+          "z": 100.7
+        },
+        "grenadeType": 2
+      }
+    },
+    "v5af67953": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "342d884353a0852cadc1406239eeab5fac6d3e59e019b14aeb64bb115f74991e",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-123809-788200",
+        "inferno-20261207-124502-475500"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        17.481,
+        17.481
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1844.5843505859375,
+          "y": -172.0052947998047,
+          "z": 327.74896240234375
+        },
+        "v": {
+          "x": 656.1956176757812,
+          "y": 1.0418928861618042,
+          "z": 158.21258544921875
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2451.76,
+          "y": -170.38,
+          "z": 113.98
+        },
+        "grenadeType": 2
+      }
+    },
+    "v3f96d066": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "35de1be6c61e00548cfedb11d780dc9c1815ebf65b4ae7afd271b9fad87d26c5",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-124502-475500",
+        "inferno-20261207-125210-154100"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        40.708,
+        40.708
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 732.210693359375,
+          "y": 236.28309631347656,
+          "z": 169.66246032714844
+        },
+        "v": {
+          "x": 134.14268493652344,
+          "y": -292.1863708496094,
+          "z": 593.51318359375
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 936.66,
+          "y": -163.07,
+          "z": 672.77
+        },
+        "grenadeType": 1
+      }
+    },
+    "v772c5331": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "d9ad83bdb807da12f78965ae18d7425164e9fd356b44ceb914380357fd91b289",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-130035-237000",
+        "inferno-20261207-130327-227800"
+      ],
+      "passSha256": [
+        "7beb214b6cb4c843e1fea8298791c5563af21b70e86cb25892ec0969730a4576",
+        "8e56aca1b06a702147ac11110517f22897cdff02ba2f72bbb8d30bc1689ca58e"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        17.818,
+        17.818
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 520.2987060546875,
+          "y": 2018.8675537109375,
+          "z": 204.61285400390625
+        },
+        "v": {
+          "x": -430.3787536621094,
+          "y": -849.8226318359375,
+          "z": 194.6068572998047
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 153.13,
+          "y": 886.71,
+          "z": 143.84
+        },
+        "grenadeType": 1
+      }
+    },
+    "veb4297d3": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "5d40f577279b19157aef971f8d14eb4a13fb3564f6e6a6e6c45eaec5a2acc227",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-124502-475500",
+        "inferno-20261207-125210-154100"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        25.687,
+        25.687
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": 1577.9349365234375,
+          "y": -384.9023742675781,
+          "z": 326.64898681640625
+        },
+        "v": {
+          "x": 539.704345703125,
+          "y": -292.6701354980469,
+          "z": 280.5145263671875
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 2118.3,
+          "y": -438.9,
+          "z": 365.64
+        },
+        "grenadeType": 1
+      }
+    },
+    "v4ba87ae0": {
+      "method": "manual",
+      "repeats": 2,
+      "recipeHash": "352286720d6e32a141499f6b6c01393b50fd2b16497291ca34414a2953ef60f8",
+      "geometry": "21B8B4F47B267A31904C628F3B6E444C0CBC52E6FC1FDE82A09104C82A9C6BC1",
+      "sessions": [
+        "inferno-20261207-124502-475500",
+        "inferno-20261207-125210-154100"
+      ],
+      "passSha256": [
+        "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+        "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3"
+      ],
+      "replaySource": {
+        "kind": "engine_api",
+        "precision": "full"
+      },
+      "errors": [
+        7.533,
+        7.533
+      ],
+      "spread": 0.0,
+      "ref": {
+        "p": {
+          "x": -247.2227325439453,
+          "y": 909.6321411132812,
+          "z": 90.8956298828125
+        },
+        "v": {
+          "x": 415.7266845703125,
+          "y": -208.31715393066406,
+          "z": 489.2854919433594
+        },
+        "av": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "land": {
+          "x": 428.33,
+          "y": 571.11,
+          "z": 463.48
+        },
+        "grenadeType": 1
+      }
+    }
+  },
+  "passSha256": [
+    "1252d3ea8f4100dd9c03c2b391214b358b5f08ee989b83454270e539eab6f209",
+    "23f10b659e6d3a7fd06001487fe9521900c884d25b49fd08c465cb655e18e432",
+    "2b96c79022a8f8b76392af27e5b938d4bb59a0515d4f059b49b8431a293de599",
+    "5acba84e9e0e4671223386b8a5bfd06d756cf264689e07eb2a33d81b4ac6b583",
+    "7beb214b6cb4c843e1fea8298791c5563af21b70e86cb25892ec0969730a4576",
+    "88b1b895b950e534aa63e5798b74de0d5ba352aecd107eeb69c1884529ec729a",
+    "8e56aca1b06a702147ac11110517f22897cdff02ba2f72bbb8d30bc1689ca58e",
+    "96b5f6bec32493276fa526fc07b427e08b3bd8363378a358115ed9e3d0b609df",
+    "b2836ece5f1335c77390680c0e16c6ad9d166f90abc0a779cf840b1dc62070f3",
+    "f7d51e8d28a51a5e3ca03e5d4290a113701496d691187418a12481a00d7104bb"
+  ]
+}

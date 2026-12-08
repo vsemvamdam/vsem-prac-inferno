@@ -1,0 +1,9 @@
+{
+  "map": "inferno",
+  "title": "Inferno",
+  "version": "2.1.0",
+  "workshopId": "3852238214",
+  "lineups": 100,
+  "spawnPositions": 32,
+  "prefireRoutes": 5
+}

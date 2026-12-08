@@ -1,0 +1,959 @@
+[
+ {
+  "id": "match_inferno_138159_43326",
+  "name": "HE · Banana → Banana",
+  "nameEn": "HE · Banana → Banana",
+  "side": "CT",
+  "type": "he",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 496.234,
+   "y": 2119.9331,
+   "z": 140.1398
+  },
+  "ang": {
+   "pitch": -6.5997,
+   "yaw": -110.39406
+  },
+  "dest": {
+   "x": 154.169,
+   "y": 1263.145,
+   "z": 194.268
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 15,
+   "tick": 138159,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "damage": 100,
+    "opponentsHit": 3
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "3f0d2f5e102aee4a738356effb3c58fba1ca78268db052457f274eda05cb6b70"
+ },
+ {
+  "id": "match_inferno_25885_38362",
+  "name": "HE · A Site → Apartments",
+  "nameEn": "HE · A Site → Apartments",
+  "side": "CT",
+  "type": "he",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 2212.4368,
+   "y": 299.5944,
+   "z": 144.9609
+  },
+  "ang": {
+   "pitch": -12.80634,
+   "yaw": -120.3114
+  },
+  "dest": {
+   "x": 1838.142,
+   "y": -353.648,
+   "z": 263.031
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Apartments",
+  "source": {
+   "player": "s1zzi",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 4,
+   "tick": 25885,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "damage": 64,
+    "opponentsHit": 2
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   },
+   "recordedAngles": {
+    "pitch": -9.80634,
+    "yaw": -119.8114
+   },
+   "adaptedForBuild": "27215354"
+  },
+  "recipeHash": "33158793a0b5989c6e71260ddf30eb7c3e02f43eede2f72e634922abad1cd689",
+  "desc": "Адаптация упражнения из матча к текущей физике. Займите отмеченную позицию, совместите прицел и отпустите ЛКМ стоя."
+ },
+ {
+  "id": "match_inferno_57745_43326",
+  "name": "Fire · Banana → B Site",
+  "nameEn": "Fire · Banana → B Site",
+  "side": "T",
+  "type": "molotov",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 24.2041,
+   "y": 1419.5651,
+   "z": 106.3125
+  },
+  "ang": {
+   "pitch": -16.13754,
+   "yaw": 46.94836
+  },
+  "dest": {
+   "x": 801.561,
+   "y": 2224.093,
+   "z": 138.031
+  },
+  "thr": 65,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 8,
+   "tick": 57745,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "damage": 16,
+    "opponentsHit": 2
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "grenadeType": 2,
+  "recipeHash": "f610b6e9ade5199b4f7915137b8dddcfe5b2a470045600f502b22cfb85e332a7"
+ },
+ {
+  "id": "match_inferno_159454_43326",
+  "name": "Flash · A Site → A Site",
+  "nameEn": "Flash · A Site → A Site",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 2308.6189,
+   "y": 1036.7991,
+   "z": 160.9037
+  },
+  "ang": {
+   "pitch": -9.188,
+   "yaw": -112.40799
+  },
+  "dest": {
+   "x": 1897.792,
+   "y": 40.435,
+   "z": 147.227
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 17,
+   "tick": 159454,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 3,
+    "longestSeconds": 5.0
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "6df9a69e6615b4661da015f70aba6801ccbd1f55c599b64b9650a74452b3dec6"
+ },
+ {
+  "id": "match_inferno_34313_12353",
+  "name": "Flash · B Site → Banana",
+  "nameEn": "Flash · B Site → Banana",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 69.8233,
+   "y": 2784.8909,
+   "z": 161.0312
+  },
+  "ang": {
+   "pitch": -22.48386,
+   "yaw": -47.34558
+  },
+  "dest": {
+   "x": 722.951,
+   "y": 2076.0,
+   "z": 358.73
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "esenthial",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 5,
+   "tick": 34313,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 3,
+    "longestSeconds": 4.98
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "7b60749b41a96da8bcacc383ad65a5f6793678c16547adc9887ad8fc5c9f9c50"
+ },
+ {
+  "id": "match_inferno_159552_38362",
+  "name": "Flash · Top Mid → Pit",
+  "nameEn": "Flash · Top Mid → Pit",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1465.6687,
+   "y": 165.3877,
+   "z": 132.0312
+  },
+  "ang": {
+   "pitch": -13.81599,
+   "yaw": -29.25076
+  },
+  "dest": {
+   "x": 2364.144,
+   "y": -337.798,
+   "z": 177.418
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "Pit",
+  "source": {
+   "player": "s1zzi",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 17,
+   "tick": 159552,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 3,
+    "longestSeconds": 3.33
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "b30e99a7325b3259821876d5336c65fffe88a5796f93d43212482c61ec1446da"
+ },
+ {
+  "id": "match_inferno_35195_43326",
+  "name": "Flash · Banana → B Site",
+  "nameEn": "Flash · Banana → B Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 741.9984,
+   "y": 1950.1458,
+   "z": 136.0313
+  },
+  "ang": {
+   "pitch": -29.42996,
+   "yaw": 116.7009
+  },
+  "dest": {
+   "x": 338.269,
+   "y": 2752.855,
+   "z": 434.173
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 5,
+   "tick": 35195,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 4.63
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "756bdac16d4f13de69ab258b03bbb7e672674bf98cfd8c77e4e6295749606adc"
+ },
+ {
+  "id": "match_inferno_94640_73659",
+  "name": "Flash · B Site → Banana",
+  "nameEn": "Flash · B Site → Banana",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 847.8961,
+   "y": 2510.9143,
+   "z": 140.0843
+  },
+  "ang": {
+   "pitch": -29.76367,
+   "yaw": -123.5828
+  },
+  "dest": {
+   "x": 453.948,
+   "y": 1953.295,
+   "z": 447.6
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "kensizor",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 12,
+   "tick": 94640,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 4.52
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "59dc6bffda305b92e6fef2213ea2c9e52c1906274dd5d03c5a70d75ebe994e52"
+ },
+ {
+  "id": "match_inferno_66590_43326",
+  "name": "Flash · Banana → B Site",
+  "nameEn": "Flash · Banana → B Site",
+  "side": "T",
+  "type": "flash",
+  "jump": true,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 124.9587,
+   "y": 1497.7383,
+   "z": 104.0313
+  },
+  "ang": {
+   "pitch": -0.23312,
+   "yaw": 60.24182
+  },
+  "dest": {
+   "x": 668.581,
+   "y": 2448.576,
+   "z": 413.054
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 9,
+   "tick": 66590,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 4.48
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "4641474df1aac1f18b84c996c8aa987d5367d27dbc67872907f06f367fac42a9"
+ },
+ {
+  "id": "match_inferno_35701_50233",
+  "name": "Flash · Banana → B Site",
+  "nameEn": "Flash · Banana → B Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 457.2734,
+   "y": 1833.3539,
+   "z": 136.0312
+  },
+  "ang": {
+   "pitch": -24.05011,
+   "yaw": 61.64841
+  },
+  "dest": {
+   "x": 908.464,
+   "y": 2669.504,
+   "z": 356.986
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "iM",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 5,
+   "tick": 35701,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 3.77
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "cae0d521d6d6e65fb450a7f2e920ae21cab6b762751c5710035877b3d950ae33"
+ },
+ {
+  "id": "match_inferno_35558_38362",
+  "name": "Flash · B Site → Banana",
+  "nameEn": "Flash · B Site → Banana",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 4.6549,
+   "y": 2561.4548,
+   "z": 161.0312
+  },
+  "ang": {
+   "pitch": -9.55124,
+   "yaw": -3.97568
+  },
+  "dest": {
+   "x": 728.371,
+   "y": 2490.297,
+   "z": 195.624
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "s1zzi",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 5,
+   "tick": 35558,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 1.88
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "dc6140be74cf6ff651ec0c359ecd4bf5f09aa240afc39e835cfb8a96e7571a73"
+ },
+ {
+  "id": "match_inferno_69824_50233",
+  "name": "Flash · Banana → B Site",
+  "nameEn": "Flash · Banana → B Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 430.1471,
+   "y": 1773.5916,
+   "z": 226.0312
+  },
+  "ang": {
+   "pitch": -15.89276,
+   "yaw": 96.56537
+  },
+  "dest": {
+   "x": 314.017,
+   "y": 2782.598,
+   "z": 322.425
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "iM",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 9,
+   "tick": 69824,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 4.76
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "62f16108fe7835743300102880339bb28e3c045220f45a9e1850ce6deee2d376"
+ },
+ {
+  "id": "match_inferno_51185_68840",
+  "name": "Flash · Middle → Quad",
+  "nameEn": "Flash · Middle → Quad",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 505.1217,
+   "y": 663.9352,
+   "z": 97.2811
+  },
+  "ang": {
+   "pitch": -24.95029,
+   "yaw": -16.54575
+  },
+  "dest": {
+   "x": 1408.052,
+   "y": 395.689,
+   "z": 330.442
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Quad",
+  "source": {
+   "player": "w0nderful",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 7,
+   "tick": 51185,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 4.53
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "0ce4ff3734d35e67ed0ee77fb00f684906b2bd8298eacb456152b8cee060b013"
+ },
+ {
+  "id": "match_inferno_4300_36904",
+  "name": "Flash · A Site → A Site",
+  "nameEn": "Flash · A Site → A Site",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1991.0093,
+   "y": 511.6661,
+   "z": 160.0312
+  },
+  "ang": {
+   "pitch": -10.58189,
+   "yaw": -43.35995
+  },
+  "dest": {
+   "x": 2415.848,
+   "y": 98.219,
+   "z": 146.21
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "npl",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 1,
+   "tick": 4300,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 4.44
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 2
+   }
+  },
+  "recipeHash": "d3069e7d717cd73b643d38821a00991c5c1aff70931ab58c5cf0ccf43b13dc39"
+ },
+ {
+  "id": "match_inferno_78300_15519",
+  "name": "Flash · B Site → Banana",
+  "nameEn": "Flash · B Site → Banana",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 876.2252,
+   "y": 2779.9329,
+   "z": 134.88
+  },
+  "ang": {
+   "pitch": -29.28406,
+   "yaw": -121.10401
+  },
+  "dest": {
+   "x": 411.302,
+   "y": 2009.32,
+   "z": 430.693
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "alex666",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 10,
+   "tick": 78300,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.9
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "db4a047d8c75583fdd86c5a2c2b3cffc28b879b6ff711bff1e0fe030cf18773f"
+ },
+ {
+  "id": "match_inferno_57963_68840",
+  "name": "Flash · Lower Mid → Banana",
+  "nameEn": "Flash · Lower Mid → Banana",
+  "side": "T",
+  "type": "flash",
+  "jump": true,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -374.939,
+   "y": 757.8172,
+   "z": -2.7833
+  },
+  "ang": {
+   "pitch": -25.92842,
+   "yaw": 43.02658
+  },
+  "dest": {
+   "x": 71.75,
+   "y": 1174.75,
+   "z": 497.056
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "w0nderful",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 8,
+   "tick": 57963,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.78
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "5543352baa42abd91ad0a66871b6200b8b978ab5768369cbc51d41956ffc3154"
+ },
+ {
+  "id": "match_inferno_144927_73659",
+  "name": "Flash · Banana → Banana",
+  "nameEn": "Flash · Banana → Banana",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 179.9688,
+   "y": 988.0298,
+   "z": 85.3217
+  },
+  "ang": {
+   "pitch": -17.47479,
+   "yaw": 88.30261
+  },
+  "dest": {
+   "x": 272.298,
+   "y": 1855.132,
+   "z": 209.054
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "kensizor",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 16,
+   "tick": 144927,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 0.97
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "4581f61311989d036b691b3d20e62b9ea4cca7b6f0c9ed6aa233521abded6865"
+ },
+ {
+  "id": "match_inferno_16019_36904",
+  "name": "Flash · B Site → Banana",
+  "nameEn": "Flash · B Site → Banana",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 484.3525,
+   "y": 3262.8416,
+   "z": 167.0312
+  },
+  "ang": {
+   "pitch": -10.46756,
+   "yaw": -75.63984
+  },
+  "dest": {
+   "x": 773.298,
+   "y": 2134.682,
+   "z": 171.66
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "npl",
+   "team": "B8",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 3,
+   "tick": 16019,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 0.89
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "1d63b1d7160f3a4483940997df5252b9383e6cbbe93d2a584ab7d9e7c0d9cc14"
+ },
+ {
+  "id": "match_inferno_13701_43326",
+  "name": "Flash · Middle → Banana",
+  "nameEn": "Flash · Middle → Banana",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 62.22,
+   "y": 934.4896,
+   "z": 82.0323
+  },
+  "ang": {
+   "pitch": -24.99905,
+   "yaw": 70.67505
+  },
+  "dest": {
+   "x": 373.78,
+   "y": 1822.935,
+   "z": 297.371
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "Banana",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "B8 vs Natus Vincere",
+   "event": "IEM Rio 2026",
+   "round": 3,
+   "tick": 13701,
+   "date": "2026-04-13",
+   "url": "https://www.hltv.org/matches/2393086/b8-vs-natus-vincere-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 0.77
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "98eb59957cb456069a2ab21965da851aa4fe621a969b4f6ab252c3d0244f7c93"
+ }
+]
